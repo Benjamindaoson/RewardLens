@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.egg-info/
+build/
+dist/
+.cache/
+*.log
+outputs/
+*.zip
+*.tar
+*.tar.gz
